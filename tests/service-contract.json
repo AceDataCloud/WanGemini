@@ -1,0 +1,67 @@
+{
+  "extension": "wan-by-ace-data-cloud",
+  "slug": "wan",
+  "endpoint": "https://wan.mcp.acedata.cloud/mcp",
+  "env_var": "ACEDATACLOUD_WAN_TOKEN",
+  "reference": "wan_list_models",
+  "lookup": "wan_get_task",
+  "source": "https://github.com/AceDataCloud/WanMCP/tree/7806f4c2f62d3aab1000bec7d48cacebe3e24d0b",
+  "tool_parameters": {
+    "wan_list_models": [],
+    "wan_list_resolutions": [],
+    "wan_generate_video": [
+      "prompt",
+      "model",
+      "negative_prompt",
+      "duration",
+      "resolution",
+      "audio",
+      "audio_url",
+      "prompt_extend",
+      "size",
+      "shot_type",
+      "callback_url",
+      "media",
+      "ratio",
+      "seed",
+      "watermark"
+    ],
+    "wan_generate_video_from_image": [
+      "prompt",
+      "image_url",
+      "model",
+      "negative_prompt",
+      "duration",
+      "resolution",
+      "reference_video_urls",
+      "shot_type",
+      "audio",
+      "audio_url",
+      "prompt_extend",
+      "size",
+      "callback_url",
+      "media",
+      "ratio",
+      "seed",
+      "watermark"
+    ],
+    "wan_generate_video_all_in_one": [
+      "prompt",
+      "media",
+      "duration",
+      "resolution",
+      "ratio",
+      "audio",
+      "seed",
+      "watermark",
+      "callback_url"
+    ],
+    "wan_get_task": [
+      "task_id"
+    ]
+  },
+  "artwork": {
+    "source": "https://cdn.acedata.cloud/a033884259.png",
+    "sha256": "795e2f06188d83cd03828597cfbbfdc3d9f33c5503fcfcf7af0ce858d13d9a97"
+  }
+}
