@@ -1,5 +1,7 @@
 # Gemini CLI 的 Wan 扩展 · Ace Data Cloud
 
+新安装使用 `gemini extensions install https://github.com/AceDataCloud/WanMCP`。已有用户可运行 `gemini extensions update wan-by-ace-data-cloud`，按提示更新至迁移版，再检查更新以切换来源。保留原有的扩展名称和凭据设置。固定旧标签的安装请改用新仓库 URL。
+
 用文字、首尾帧或参考素材生成 Wan 视频，然后查询原任务。 此扩展由 Ace Data Cloud 独立维护。
 
 [English](../README.md) · [应用和 API Key](https://platform.acedata.cloud/console/applications?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=wan-gemini) · [当前价格](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=wan-gemini)

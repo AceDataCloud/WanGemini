@@ -1,5 +1,7 @@
 # Wan by Ace Data Cloud for Gemini CLI
 
+New installations use `gemini extensions install https://github.com/AceDataCloud/WanMCP`. On an existing installation, run `gemini extensions update wan-by-ace-data-cloud`, accept the migration release and check for updates again to switch sources. The extension and credential setting names are preserved. For installations pinned to an old tag, install from the new repository URL.
+
 ![Wan](assets/icon.png)
 
 Create a Wan video from text, frames, or references and retrieve its original task. Ace Data Cloud maintains this independent integration for Gemini CLI.

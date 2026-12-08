@@ -1,6 +1,6 @@
 {
   "name": "wan-by-ace-data-cloud",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create a Wan video from text, frames, or references and retrieve its original task. Independent integration by Ace Data Cloud.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
@@ -26,5 +26,6 @@
       "envVar": "ACEDATACLOUD_WAN_TOKEN",
       "sensitive": true
     }
-  ]
+  ],
+  "migratedTo": "https://github.com/AceDataCloud/WanMCP"
 }
